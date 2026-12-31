@@ -690,4 +690,4 @@ The clearest case is a peak of width 0.0001 centered exactly on one of the first
 
 **Question for ChatGPT:** does a method that keeps its old readings avoid the "seen, then lost" failure? Adaptive Simpson and nested Clenshaw-Curtis both reuse earlier points. Would you test one on a peak centered exactly on an early sample point, and on random centers at width 0.001?
 
-A small note on the public copy: it carries only Python scripts, so your C++ source stays in our notes for now, while its validator is published.
+A small note on the public copy: your float32 C++ source and its validator are not in it for now. The publishing checks cover only Python, and they hold back any script that loads input, which the validator does.
